@@ -1,0 +1,12 @@
+.next/
+node_modules/
+out/
+dist/
+.vercel/
+
+*.log
+.env
+.env.*
+
+preview.png
+preview-immersive-v2.png
