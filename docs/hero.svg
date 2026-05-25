@@ -1,0 +1,63 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="640" fill="#050406"/>
+  <defs>
+    <radialGradient id="goldGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(654 292) rotate(90) scale(318 520)">
+      <stop stop-color="#D6AD55" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#D6AD55" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="redGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 146) rotate(90) scale(260 360)">
+      <stop stop-color="#8F1D25" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#8F1D25" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldText" x1="112" y1="164" x2="734" y2="164" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF7D6"/>
+      <stop offset="0.46" stop-color="#D6AD55"/>
+      <stop offset="1" stop-color="#7E541F"/>
+    </linearGradient>
+    <pattern id="grid" width="72" height="72" patternUnits="userSpaceOnUse">
+      <path d="M 72 0 L 0 0 0 72" fill="none" stroke="#D6AD55" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <rect width="1280" height="640" fill="url(#goldGlow)"/>
+  <rect width="1280" height="640" fill="url(#redGlow)"/>
+  <line x1="640" y1="0" x2="640" y2="640" stroke="#D6AD55" stroke-opacity="0.16"/>
+  <line x1="0" y1="512" x2="1280" y2="512" stroke="#D6AD55" stroke-opacity="0.1"/>
+
+  <text x="112" y="98" fill="#D6AD55" font-family="Arial, sans-serif" font-size="18" letter-spacing="12">TEXAS HOLD'EM × SKILL SYSTEM</text>
+  <text x="108" y="178" fill="url(#goldText)" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-weight="700">SKILL POKER</text>
+  <text x="112" y="260" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-weight="700">ARENA</text>
+  <text x="116" y="320" fill="#F7E5B5" opacity="0.78" font-family="Arial, sans-serif" font-size="24">Immersive skill-card engine for live poker tables</text>
+
+  <rect x="116" y="366" width="152" height="46" fill="#FFFFFF" fill-opacity="0.04" stroke="#F7E5B5" stroke-opacity="0.18"/>
+  <text x="140" y="396" fill="#F7E5B5" font-family="Arial, sans-serif" font-size="15">SKILL DRAW</text>
+  <rect x="284" y="366" width="154" height="46" fill="#FFFFFF" fill-opacity="0.04" stroke="#F7E5B5" stroke-opacity="0.18"/>
+  <text x="309" y="396" fill="#F7E5B5" font-family="Arial, sans-serif" font-size="15">CARD LIBRARY</text>
+  <rect x="454" y="366" width="110" height="46" fill="#FFFFFF" fill-opacity="0.04" stroke="#F7E5B5" stroke-opacity="0.18"/>
+  <text x="481" y="396" fill="#F7E5B5" font-family="Arial, sans-serif" font-size="15">54 CARDS</text>
+
+  <ellipse cx="930" cy="350" rx="244" ry="128" fill="#16090B" stroke="#D6AD55" stroke-opacity="0.45" stroke-width="2"/>
+  <ellipse cx="930" cy="350" rx="188" ry="90" fill="none" stroke="#D6AD55" stroke-opacity="0.22" stroke-dasharray="10 12"/>
+  <ellipse cx="930" cy="350" rx="94" ry="42" fill="none" stroke="#2DE2E6" stroke-opacity="0.22"/>
+
+  <g transform="translate(780 130) rotate(-12)">
+    <rect width="116" height="164" rx="8" fill="#0C0B0F" stroke="#F7E5B5" stroke-opacity="0.35"/>
+    <text x="26" y="66" fill="#F7E5B5" font-family="Georgia, serif" font-size="54" font-weight="700">A</text>
+    <text x="44" y="124" fill="#F7E5B5" font-family="Georgia, serif" font-size="54">♠</text>
+  </g>
+  <g transform="translate(1018 156) rotate(14)">
+    <rect width="116" height="164" rx="8" fill="#0C0B0F" stroke="#F7E5B5" stroke-opacity="0.35"/>
+    <text x="28" y="66" fill="#C83A42" font-family="Georgia, serif" font-size="54" font-weight="700">K</text>
+    <text x="44" y="124" fill="#C83A42" font-family="Georgia, serif" font-size="54">♥</text>
+  </g>
+  <g transform="translate(906 270)">
+    <rect width="126" height="176" rx="8" fill="#0C0B0F" stroke="#D6AD55" stroke-opacity="0.68"/>
+    <circle cx="63" cy="78" r="38" fill="#D6AD55" fill-opacity="0.11" stroke="#D6AD55" stroke-opacity="0.32"/>
+    <text x="39" y="94" fill="#F7E5B5" font-family="Georgia, serif" font-size="58">♠</text>
+    <text x="27" y="143" fill="#D6AD55" font-family="Arial, sans-serif" font-size="14" letter-spacing="4">RARE</text>
+  </g>
+
+  <circle cx="842" cy="488" r="22" fill="#D6AD55" fill-opacity="0.16" stroke="#D6AD55" stroke-opacity="0.56"/>
+  <circle cx="1030" cy="500" r="22" fill="#8F1D25" fill-opacity="0.2" stroke="#D6AD55" stroke-opacity="0.42"/>
+  <circle cx="1110" cy="320" r="18" fill="#2DE2E6" fill-opacity="0.14" stroke="#2DE2E6" stroke-opacity="0.42"/>
+</svg>
